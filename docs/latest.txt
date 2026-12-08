@@ -1,6 +1,6 @@
 ================================================
   波哥信号 · 美股日报  数据截至 2026-12-07 收盘(ET)
-  生成 12-07 21:28 纽约 = 12-08 10:28 新加坡
+  生成 12-08 01:49 纽约 = 12-08 14:49 新加坡
 ================================================
 
 ① 决 策 —— 今天做什么
@@ -15,9 +15,9 @@
   NASDAQ:PLTR   板块背离
 【风险】无近端风险事件
 【恐慌买入计划】🔔进行中(冷静时写死的规则)
-  ①恐慌档 ✅已触发11-05 — 派发7(峰10) 距60日高-7.6% · 门槛 派发≥6 且 回撤≤-5.0%
+  ①恐慌档 ✅已触发11-05 — 派发8(峰10) 距60日高-7.6% · 门槛 派发≥6 且 回撤≤-5.0%
   ②释放档 ✅已触发11-09 — 阶段P0
-  ③确认档 ○待触发 — 阶段P0 · 派发7 · 未站上MA50
+  ③确认档 ○待触发 — 阶段P0 · 派发8 · 未站上MA50
   买什么: 指数(QQQ/SPY)不是个股——指数不归零/不需基本面判断/不被单票爆雷打脸, "机会几乎不会错"只在指数上成立
   纪律: 每档只动预留现金1/3 · 框架底无止损位 · 单档触发一次不重复
 ------------------------------------------------
@@ -28,9 +28,9 @@
   SPX 7223 (MA50-4.3%) · RSI 43 · VIX 23.3
   风格: MTUM/MAGS 1.02 站上20日均 → 动量MTUM
   日性质(因子ETF超额·非纯因子): 动量-1.4 高贝-2.2 低波+0.2 价值-1.3 → 去杠杆/轮动日
-  派发 ▇▇▆██▇▇▆▆▆██████████▇▇▇▇█ (7/吸3) → 仓位20%
+  派发 ▇▇▆██▇▇▆▆▆██████████▇▇▇▇█ (8/吸3) → 仓位20%
   阶段P0 恐慌未释放 恐慌1/4 共识0/5 缺:QQQ站上20日线*
-  宏观 ✗ATR1493% ✗10Y5.00% ✅HYG/LQD0.7379 ✅USD/JPY160.39
+  宏观 ✗ATR1493% ✗10Y5.00% ✅HYG/LQD0.7379 ✅USD/JPY160.74
 ------------------------------------------------
 【主题雷达】今天钱去哪了(池外65主题·不给信号)
   涨幅优先: AMEX:HACK 网络安全  NASDAQ:WCLD 云软件  AMEX:UNG 天然气  NASDAQ:PPH 制药  AMEX:XLP 必选消费 (Staples)
@@ -62,11 +62,11 @@
   上升趋势占比 12%
   🟢合格·在买点区(4): NYSE:NET NASDAQ:CIBR NYSE:LLY NYSE:ANET
   🟢合格·追高区勿追(0): 无
-  🔴淘汰(38): SZSE:301018(申菱) SSE:688627(精智达) SSE:688525(佰维) SSE:688498(源杰) NASDAQ:CIFR NYSE:BE SZSE:300499(高澜) NASDAQ:HUT AMEX:GDX NYSE:CAT SZSE:300394(天孚) NASDAQ:LITE SZSE:301308(江波龙) SZSE:300476(胜宏) NASDAQ:RKLB SSE:605589(圣泉) SZSE:002837(英维克) SZSE:300990(同飞) SSE:601208(东材) NASDAQ:INTC SZSE:001309(德明利) SZSE:300502(新易盛) NASDAQ:APLD SSE:603986(兆易) NASDAQ:WULF SSE:601138(富联) NASDAQ:NBIS NASDAQ:SNDK NYSE:GEV SZSE:300308(旭创) NASDAQ:HOOD NASDAQ:CORZ NASDAQ:AMAT NASDAQ:AXTI NASDAQ:IREN SZSE:002463(沪电) NASDAQ:AAOI NASDAQ:CRDO
+  🔴淘汰(38): SSE:688627(精智达) SZSE:301018(申菱) SSE:688525(佰维) SSE:688498(源杰) NASDAQ:CIFR NYSE:BE SZSE:300499(高澜) NASDAQ:HUT SZSE:300394(天孚) AMEX:GDX NYSE:CAT SZSE:301308(江波龙) NASDAQ:LITE SSE:605589(圣泉) SZSE:300990(同飞) SZSE:300476(胜宏) SZSE:001309(德明利) NASDAQ:RKLB SSE:601208(东材) SZSE:002837(英维克) NASDAQ:INTC SZSE:300502(新易盛) SSE:603986(兆易) SSE:601138(富联) NASDAQ:APLD NASDAQ:WULF NASDAQ:NBIS NASDAQ:SNDK SZSE:300308(旭创) NYSE:GEV NASDAQ:HOOD NASDAQ:CORZ NASDAQ:AMAT NASDAQ:AXTI NASDAQ:IREN SZSE:002463(沪电) NASDAQ:AAOI NASDAQ:CRDO
 ------------------------------------------------
 【期权异动】新钱过滤(v/oi≥1.5)·T+1确认·仅佐证
-  今日: SNDKP$694M(v/oi18.3) MU≈$179M(v/oi40.9) QQQ≈$141M(v/oi98.6) NBISP$92M(v/oi9.8) INTCP$90M(v/oi27.4)
-  T+1核对: BEC150(12-11)✅开仓 BEC205(12-11)✅开仓 BEC210(12-11)✗未增 BEC215(12-11)✗未增
+  今日: SNDKP$685M(v/oi8.8) MU≈$180M QQQ≈$141M INTCP$90M NBISP$89M
+  T+1核对: BEC190(12-11)✗未增 BEC195(12-11)✗未增 BEC200(12-11)✗未增 BEC202.5(12-11)✗未增
 ------------------------------------------------
 
 ③ 参 考 —— 独立体系 / 背景
