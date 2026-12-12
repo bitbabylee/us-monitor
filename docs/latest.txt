@@ -1,6 +1,6 @@
 ================================================
   波哥信号 · 美股日报  数据截至 2026-12-11 收盘(ET)
-  生成 12-12 01:02 纽约 = 12-12 14:02 新加坡
+  生成 12-12 05:40 纽约 = 12-12 18:40 新加坡
 ================================================
 
 ① 决 策 —— 今天做什么
@@ -63,14 +63,13 @@
             NASDAQ:CIFR🔴  NASDAQ:WULF🔴  NASDAQ:APLD🔴 
 ------------------------------------------------
 【走势中频】只给资格·不给买点(时机仍看日线形态×日内)
-  上升趋势占比 10% · 📣RIOT S1⌐→S4↓
+  上升趋势占比 10%
   🟢合格·在买点区(2): NASDAQ:CIBR NYSE:ANET
   🟢合格·追高区勿追(0): 无
   🔴淘汰(44): SSE:688072(拓荆) SSE:688525(佰维) SZSE:301018(申菱) SSE:688627(精智达) NASDAQ:LITE NASDAQ:RKLB NASDAQ:CIFR SZSE:300499(高澜) SSE:688498(源杰) SZSE:300394(天孚) SZSE:300476(胜宏) SZSE:001309(德明利) SSE:601208(东材) SZSE:002837(英维克) AMEX:GDX NASDAQ:HUT SZSE:301308(江波龙) SSE:603986(兆易) NASDAQ:SNDK NYSE:BE NASDAQ:SMH NASDAQ:HOOD NASDAQ:CRWD SSE:605589(圣泉) SZSE:300990(同飞) NYSE:NET NYSE:LLY NASDAQ:AXTI NASDAQ:INTC SZSE:300502(新易盛) NYSE:CAT NASDAQ:AAOI SZSE:300308(旭创) SSE:601138(富联) NASDAQ:NBIS NASDAQ:AMAT NASDAQ:IREN NASDAQ:RIOT NASDAQ:CORZ SZSE:002463(沪电) NYSE:GEV NASDAQ:APLD NASDAQ:WULF NASDAQ:CRDO
 ------------------------------------------------
 【期权异动】新钱过滤(v/oi≥1.5)·T+1确认·仅佐证
   今日: SNDKP$682M(v/oi9.2) MUC$164M(v/oi44.2) QQQ≈$134M(v/oi50.2) AMATP$92M(v/oi4.9) CATP$82M(v/oi2.8)
-  T+1核对: BEP280(12-18)✗未增 BEP290(12-18)✗未增 NBISC91(12-18)✗未增 NBISC95(12-18)✗未增
 ------------------------------------------------
 
 ③ 参 考 —— 独立体系 / 背景
