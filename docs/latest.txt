@@ -1,24 +1,22 @@
 ================================================
-  波哥信号 · 美股日报  数据截至 2026-12-11 收盘(ET)
-  生成 12-12 05:40 纽约 = 12-12 18:40 新加坡
+  波哥信号 · 美股日报  数据截至 2026-12-14 收盘(ET)
+  生成 12-15 05:15 纽约 = 12-15 18:15 新加坡
 ================================================
 
 ① 决 策 —— 今天做什么
 ================================================
-【结论】仓位上限 20% · 阶段P0 · 宏观1/4 · 动量MTUM
+【结论】仓位上限 20% · 阶段P0 · 宏观2/4 · 动量MTUM
 ------------------------------------------------
-【候选】6 只（形态+板块确认+无财报风险·未回测）
-  NASDAQ:RKLB   10EMA回调   日内:🟢稳健买点
-  NASDAQ:LITE   口袋支点      日内:🟢强动能买点
-  NASDAQ:MSFT   超跌反弹      日内:⚪观望
-  NYSE:ANET     10EMA回调   日内:🟢突破买点
-  NASDAQ:PLTR   10EMA回调   日内:🟢突破买点
-  NASDAQ:SPCX   口袋支点      日内:🔥强主升浪
+【候选】1 只（形态+板块确认+无财报风险·未回测）
+  NASDAQ:SPCX   口袋支点      日内:⚪观望
+【否决】
+  NYSE:ANET     板块背离
+  NASDAQ:CIBR   板块背离
 【风险】无近端风险事件
 【财报7日】✓已核 ?待核 —— 窗口内信号一律作废
   12-17 周四  NASDAQ:MU?
 【恐慌买入计划】🔔进行中(冷静时写死的规则)
-  ①恐慌档 ✅已触发11-05 — 派发8(峰9) 距60日高-9.6% · 门槛 派发≥6 且 回撤≤-5.0%
+  ①恐慌档 ✅已触发11-05 — 派发8(峰9) 距60日高-10.7% · 门槛 派发≥6 且 回撤≤-5.0%
   ②释放档 ✅已触发11-09 — 阶段P0
   ③确认档 ○待触发 — 阶段P0 · 派发8 · 未站上MA50
   买什么: 指数(QQQ/SPY)不是个股——指数不归零/不需基本面判断/不被单票爆雷打脸, "机会几乎不会错"只在指数上成立
@@ -28,48 +26,48 @@
 ② 证 据 —— 凭什么这么判
 ================================================
 【大盘】
-  SPX 7066 (MA50-5.9%) · RSI 57 · VIX 23.2
+  SPX 6985 (MA50-6.8%) · RSI 35 · VIX 24.6
   风格: MTUM/MAGS 1.02 站上20日均 → 动量MTUM
-  日性质(因子ETF超额·非纯因子): 动量-0.5 高贝+1.1 低波-0.7 价值+0.6 → 价值轮动日
-  派发 █▇▇▆▆▆██████████▇▇▇▇█▇▇██ (8/吸3) → 仓位20%
+  日性质(因子ETF超额·非纯因子): 动量+0.1 高贝-0.1 低波+0.6 价值-0.2 → 中性日
+  派发 ▇▇▆▆▆██████████▇▇▇▇█▇▇███ (8/吸3) → 仓位20%
   阶段P0 恐慌未释放 恐慌1/4 共识0/5 缺:QQQ站上20日线*
-  宏观 ✗ATR1484% ✗10Y4.88% ✗HYG/LQD0.7334 ✅USD/JPY161.56
+  宏观 ✅ATR1474% ✗10Y4.86% ✗HYG/LQD0.7317 ✅USD/JPY161.41
 ------------------------------------------------
 【主题雷达】今天钱去哪了(池外65主题·不给信号)
-  涨幅优先: AMEX:UNG 天然气  NASDAQ:HERO 游戏  AMEX:UUP 美元  NASDAQ:ESPO 电竞  NASDAQ:TLT 长债
-  短线改善: AMEX:JETS 航空  AMEX:ARKX 太空
+  涨幅优先: NASDAQ:TLT 长债  AMEX:UUP 美元  NASDAQ:HERO 游戏  AMEX:UNG 天然气  NASDAQ:ESPO 电竞
+  短线改善: AMEX:JETS 航空  NASDAQ:UFO 卫星  AMEX:ARKX 太空  AMEX:ARKQ 自动驾驶科技  AMEX:KARS 电动出行
 ------------------------------------------------
 【板块】
-  强: NASDAQ:SOXX+3.6% · AMEX:XLC+1.1% · AMEX:ITA+1.0%
-  🚨砸盘: AMEX:XLE-5.1%(量2.0x)
-  主题🔥 🔥 AI算力 +3.9%  龙头 NASDAQ:AVGO
-  主题🧊 ⚡ AI电网 -2.1%
-  主题🧊 ️ 网络安全 -3.2%
-  主题🧊 ☁️ 云计算 -5.1%
-  主题🧊 矿转AIDC -8.3%
+  强: AMEX:XLU+1.9% · AMEX:XLY+1.3% · AMEX:XLRE+1.0%
+  主题🔥 ⚡ AI电网 +2.7%  龙头 NASDAQ:CEG
+  主题🔥 ☁ 云计算  +2.1%  龙头 NASDAQ:DDOG
+  主题🧊 矿转AIDC -2.7%
+  主题🧊 🪙 黄金   -2.8%
 ------------------------------------------------
 【个股信号】日线资格 × 日内时机（同源串联·未回测）
- ▶ 日线+日内同向
-   NASDAQ:RKLB   🟢10EMA回调   🟢稳健买点
-   NASDAQ:LITE   💡口袋支点      🟢强动能买点
-   NYSE:ANET     🟢10EMA回调   🟢突破买点
-   NASDAQ:PLTR   🟢10EMA回调   🟢突破买点
-   NASDAQ:SPCX   💡口袋支点      🔥强主升浪
  ▶ 等时机（日内未给买点）
-   NASDAQ:MSFT   🚀超跌反弹      ⚪观望
-  日内异动: NASDAQ:AAOI🟢  NASDAQ:INTC🟢  NASDAQ:AMAT🟢  NASDAQ:SMH🟢 
-            NYSE:NET🔴  NASDAQ:HOOD🔴  NASDAQ:AMD🟢  NASDAQ:MU🟢 
-            NASDAQ:AXTI🟢  NYSE:SNOW🔴  NASDAQ:IREN🔴  NASDAQ:RIOT🔴 
-            NASDAQ:CIFR🔴  NASDAQ:WULF🔴  NASDAQ:APLD🔴 
+   NASDAQ:SPCX   💡口袋支点      ⚪观望
+ ▶ 冲突（日线买点/日内破位）
+   NYSE:ANET     🟢10EMA回调   🔴规避/止损
+   NASDAQ:CIBR   🟢10EMA回调   🔴规避/止损
+  日内异动: NYSE:BE🔴  NASDAQ:NBIS🔴  NASDAQ:LITE🔴  NASDAQ:AAOI🔴 
+            NASDAQ:MSFT🔴  NASDAQ:INTC🔴  NASDAQ:AMAT🔴  NASDAQ:SMH🔴 
+            NASDAQ:SNDK🔴  NASDAQ:QQQ🔴  NYSE:NET🔴  NASDAQ:CRWD🔴 
+            NASDAQ:CRDO🔴  NASDAQ:HOOD🔴  NASDAQ:AMD🔴  NASDAQ:MU🔴 
+            NASDAQ:AXTI🔴  NASDAQ:PLTR🔴  AMEX:GDX🔴  NASDAQ:IREN🔴 
+            NASDAQ:CORZ🔴  NASDAQ:RIOT🔴  NASDAQ:HUT🔴  NASDAQ:WULF🔴 
+            NASDAQ:APLD🔴 
+  盘前±2%: NYSE:NET+4.9%
 ------------------------------------------------
 【走势中频】只给资格·不给买点(时机仍看日线形态×日内)
-  上升趋势占比 10%
+  上升趋势占比 10% · 📣生益 S1⌐→S4↓
   🟢合格·在买点区(2): NASDAQ:CIBR NYSE:ANET
   🟢合格·追高区勿追(0): 无
-  🔴淘汰(44): SSE:688072(拓荆) SSE:688525(佰维) SZSE:301018(申菱) SSE:688627(精智达) NASDAQ:LITE NASDAQ:RKLB NASDAQ:CIFR SZSE:300499(高澜) SSE:688498(源杰) SZSE:300394(天孚) SZSE:300476(胜宏) SZSE:001309(德明利) SSE:601208(东材) SZSE:002837(英维克) AMEX:GDX NASDAQ:HUT SZSE:301308(江波龙) SSE:603986(兆易) NASDAQ:SNDK NYSE:BE NASDAQ:SMH NASDAQ:HOOD NASDAQ:CRWD SSE:605589(圣泉) SZSE:300990(同飞) NYSE:NET NYSE:LLY NASDAQ:AXTI NASDAQ:INTC SZSE:300502(新易盛) NYSE:CAT NASDAQ:AAOI SZSE:300308(旭创) SSE:601138(富联) NASDAQ:NBIS NASDAQ:AMAT NASDAQ:IREN NASDAQ:RIOT NASDAQ:CORZ SZSE:002463(沪电) NYSE:GEV NASDAQ:APLD NASDAQ:WULF NASDAQ:CRDO
+  🔴淘汰(45): SSE:688072(拓荆) SSE:688627(精智达) NASDAQ:RKLB NASDAQ:LITE SSE:688525(佰维) SSE:688498(源杰) SZSE:300499(高澜) NASDAQ:CIFR SSE:603986(兆易) SZSE:002837(英维克) NASDAQ:SNDK NYSE:BE SZSE:301308(江波龙) SZSE:300394(天孚) SZSE:300502(新易盛) NASDAQ:HUT NASDAQ:HOOD NYSE:NET AMEX:GDX SSE:605589(圣泉) SZSE:300990(同飞) NASDAQ:CRWD SSE:600183(生益) NYSE:CAT SZSE:300476(胜宏) NASDAQ:SMH NYSE:LLY SZSE:300308(旭创) NASDAQ:AXTI SSE:601138(富联) NASDAQ:NBIS SSE:601208(东材) NASDAQ:INTC NYSE:GEV SZSE:001309(德明利) NASDAQ:AAOI SZSE:301018(申菱) SZSE:002463(沪电) NASDAQ:RIOT NASDAQ:AMAT NASDAQ:IREN NASDAQ:APLD NASDAQ:CORZ NASDAQ:WULF NASDAQ:CRDO
 ------------------------------------------------
 【期权异动】新钱过滤(v/oi≥1.5)·T+1确认·仅佐证
-  今日: SNDKP$682M(v/oi9.2) MUC$164M(v/oi44.2) QQQ≈$134M(v/oi50.2) AMATP$92M(v/oi4.9) CATP$82M(v/oi2.8)
+  今日: SNDKP$692M(v/oi8.8) MU≈$385M(v/oi50.1) QQQP$297M(v/oi99.0) MSFTP$199M(v/oi28.0) SMHP$178M(v/oi17.7)
+  T+1核对: BEC140(12-18)✗未增 BEC157.5(12-18)✅开仓 BEC175(12-18)✗未增 BEP290(12-18)✗未增
 ------------------------------------------------
 
 ③ 参 考 —— 独立体系 / 背景
