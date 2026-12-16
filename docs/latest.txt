@@ -1,6 +1,6 @@
 ================================================
   波哥信号 · 美股日报  数据截至 2026-12-14 收盘(ET)
-  生成 12-15 10:01 纽约 = 12-15 23:01 新加坡
+  生成 12-16 01:04 纽约 = 12-16 14:04 新加坡
 ================================================
 
 ① 决 策 —— 今天做什么
@@ -8,11 +8,11 @@
 【结论】仓位上限 20% · 阶段P0 · 宏观2/4 · 动量MTUM
 ------------------------------------------------
 【候选】1 只（形态+板块确认+无财报风险·未回测）
-  NASDAQ:SPCX   口袋支点      日内:⚪观望
+  NASDAQ:SPCX   口袋支点      日内:🟢稳健买点
 【否决】
   NYSE:ANET     板块背离
   NASDAQ:CIBR   板块背离
-【风险】无近端风险事件
+【风险】财报 明日 NASDAQ:MU?
 【财报7日】✓已核 ?待核 —— 窗口内信号一律作废
   12-17 周四  NASDAQ:MU?
 【恐慌买入计划】🔔进行中(冷静时写死的规则)
@@ -31,10 +31,10 @@
   日性质(因子ETF超额·非纯因子): 动量+0.1 高贝-0.1 低波+0.6 价值-0.2 → 中性日
   派发 ▇▇▆▆▆██████████▇▇▇▇█▇▇███ (8/吸3) → 仓位20%
   阶段P0 恐慌未释放 恐慌1/4 共识0/5 缺:QQQ站上20日线*
-  宏观 ✅ATR1474% ✗10Y4.86% ✗HYG/LQD0.7317 ✅USD/JPY161.41
+  宏观 ✅ATR1473% ✗10Y4.86% ✗HYG/LQD0.7317 ✅USD/JPY161.76
 ------------------------------------------------
 【主题雷达】今天钱去哪了(池外65主题·不给信号)
-  涨幅优先: AMEX:UNG 天然气  AMEX:UUP 美元  NASDAQ:TLT 长债  NASDAQ:HERO 游戏  AMEX:ITA 国防军工 (Defense)
+  涨幅优先: NASDAQ:TLT 长债  AMEX:UUP 美元  NASDAQ:HERO 游戏  AMEX:UNG 天然气  NASDAQ:ESPO 电竞
   短线改善: AMEX:JETS 航空  NASDAQ:UFO 卫星  AMEX:ARKX 太空  AMEX:ARKQ 自动驾驶科技  AMEX:KARS 电动出行
 ------------------------------------------------
 【板块】
@@ -45,23 +45,28 @@
   主题🧊 🪙 黄金   -2.8%
 ------------------------------------------------
 【个股信号】日线资格 × 日内时机（同源串联·未回测）
+ ▶ 日线+日内同向
+   NASDAQ:SPCX   💡口袋支点      🟢稳健买点
  ▶ 等时机（日内未给买点）
    NYSE:ANET     🟢10EMA回调   ⚪观望
    NASDAQ:CIBR   🟢10EMA回调   ⚪观望
-   NASDAQ:SPCX   💡口袋支点      ⚪观望
-  日内异动: NASDAQ:NBIS🔴  NASDAQ:AAOI🔴  NASDAQ:MSFT🔴  NYSE:LLY🟢 
-            NASDAQ:SNDK🔴  NYSE:NET🟢  NASDAQ:AXTI🔴  AMEX:GDX🟢 
-            NASDAQ:CIFR🔴 
-  盘前±2%: NYSE:NET+4.5% NASDAQ:AAOI-3.9% NASDAQ:RKLB+3.7% NASDAQ:LITE+3.2% NASDAQ:MU+2.9% NASDAQ:IREN+2.6% NYSE:GEV+2.6% NASDAQ:NBIS+2.5% NASDAQ:APLD+2.3% NASDAQ:WULF+2.2% NASDAQ:CRDO+2.2%
+  日内异动: NASDAQ:NBIS🔴  NASDAQ:RKLB🔴  NASDAQ:LITE🔴  NASDAQ:AAOI🟢 
+            NASDAQ:MSFT🔴  NYSE:LLY🔴  NASDAQ:INTC🔴  NASDAQ:AMAT🔴 
+            NASDAQ:SMH🔴  NYSE:GEV🔴  NASDAQ:SNDK🔴  NASDAQ:QQQ🔴 
+            NYSE:CAT🔴  NYSE:NET🔴  NASDAQ:CRWD🟢  NASDAQ:CRDO🔴 
+            NASDAQ:HOOD🔴  NASDAQ:MU🔴  NASDAQ:AXTI🔴  NYSE:SNOW🟢 
+            NASDAQ:CORZ🟢  NASDAQ:RIOT🟢  NASDAQ:CIFR🔴  NASDAQ:APLD🔴 
+  盘前±2%: NYSE:NET+10.6% NASDAQ:SNDK-6.0% NASDAQ:HOOD-5.4% NASDAQ:AAOI-5.1% NASDAQ:WULF+3.9% NASDAQ:CIFR-3.9% NASDAQ:AXTI-3.5% NASDAQ:AMAT-3.0%
 ------------------------------------------------
 【走势中频】只给资格·不给买点(时机仍看日线形态×日内)
-  上升趋势占比 10%
+  上升趋势占比 10% · 📣拓荆 S3⌒→S1⌐
   🟢合格·在买点区(2): NASDAQ:CIBR NYSE:ANET
   🟢合格·追高区勿追(0): 无
-  🔴淘汰(45): SSE:688072(拓荆) SSE:688627(精智达) NASDAQ:RKLB NASDAQ:LITE SSE:688525(佰维) SSE:688498(源杰) SZSE:300499(高澜) NASDAQ:CIFR SSE:603986(兆易) SZSE:002837(英维克) NASDAQ:SNDK NYSE:BE SZSE:301308(江波龙) SZSE:300394(天孚) SZSE:300502(新易盛) NASDAQ:HUT NASDAQ:HOOD NYSE:NET AMEX:GDX SSE:605589(圣泉) SZSE:300990(同飞) NASDAQ:CRWD SSE:600183(生益) NYSE:CAT SZSE:300476(胜宏) NASDAQ:SMH NYSE:LLY SZSE:300308(旭创) NASDAQ:AXTI SSE:601138(富联) NASDAQ:NBIS SSE:601208(东材) NASDAQ:INTC NYSE:GEV SZSE:001309(德明利) NASDAQ:AAOI SZSE:301018(申菱) SZSE:002463(沪电) NASDAQ:RIOT NASDAQ:AMAT NASDAQ:IREN NASDAQ:APLD NASDAQ:CORZ NASDAQ:WULF NASDAQ:CRDO
+  🔴淘汰(44): SSE:688498(源杰) NASDAQ:RKLB NASDAQ:LITE SSE:688627(精智达) SZSE:300394(天孚) SSE:688525(佰维) SZSE:300499(高澜) NASDAQ:CIFR SSE:603986(兆易) SZSE:002837(英维克) NASDAQ:SNDK SZSE:301308(江波龙) NYSE:BE NASDAQ:HUT NASDAQ:HOOD NYSE:NET SSE:605589(圣泉) SZSE:300502(新易盛) SZSE:300990(同飞) AMEX:GDX SSE:600183(生益) NASDAQ:CRWD SZSE:300308(旭创) NYSE:CAT SZSE:300476(胜宏) NASDAQ:SMH NYSE:LLY SSE:601138(富联) NASDAQ:AXTI SSE:601208(东材) NASDAQ:NBIS SZSE:002463(沪电) NASDAQ:INTC NYSE:GEV SZSE:001309(德明利) NASDAQ:AAOI NASDAQ:RIOT NASDAQ:AMAT NASDAQ:IREN SZSE:301018(申菱) NASDAQ:APLD NASDAQ:CORZ NASDAQ:WULF NASDAQ:CRDO
 ------------------------------------------------
 【期权异动】新钱过滤(v/oi≥1.5)·T+1确认·仅佐证
-  今日: SNDKP$663M(v/oi8.8) SMHP$171M(v/oi8.3) MSFTP$131M(v/oi8.1) MU≈$99M(v/oi4.6) AMDP$72M(v/oi10.7)
+  今日: SNDKP$648M(v/oi12.4) MUP$430M(v/oi48.1) MSFTP$419M(v/oi99.0) QQQP$247M(v/oi99.0) AMATP$218M(v/oi5.0)
+  T+1核对: BEP290(12-18)✗未增 RKLBP51(12-18)✗未增 RKLBP95(12-18)✗未增 RKLBP100(12-18)✗未增
 ------------------------------------------------
 
 ③ 参 考 —— 独立体系 / 背景
