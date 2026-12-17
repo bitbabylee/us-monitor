@@ -1,17 +1,20 @@
 ================================================
-  波哥信号 · 美股日报  数据截至 2026-12-15 收盘(ET)
-  生成 12-16 20:30 纽约 = 12-17 09:30 新加坡
+  波哥信号 · 美股日报  数据截至 2026-12-16 收盘(ET)
+  生成 12-17 13:01 纽约 = 12-18 02:01 新加坡
 ================================================
 
 ① 决 策 —— 今天做什么
 ================================================
 【结论】仓位上限 20% · 阶段P0 · 宏观2/4 · 动量MTUM
 ------------------------------------------------
-【候选】1 只（形态+板块确认+无财报风险·未回测）
-  NASDAQ:PLTR   10EMA回调   日内:🟢突破买点
+【候选】4 只（形态+板块确认+无财报风险·未回测）
+  NYSE:NET      10EMA回调   日内:🟢稳健买点
+  NASDAQ:CRDO   超跌反弹      日内:🔥强主升浪
+  NASDAQ:PLTR   10EMA回调   日内:🟡警告:临近前高
+  NASDAQ:CIBR   10EMA回调   日内:🟡警告:临近前高
 【否决】
-  NASDAQ:SPCX   板块背离
-【风险】财报 明日 NASDAQ:MU?
+  NASDAQ:MU     财报窗口?
+【风险】财报 今日NASDAQ:MU?待出·回避
 【财报7日】✓已核 ?待核 —— 窗口内信号一律作废
   12-17 周四  NASDAQ:MU?
 【恐慌买入计划】🔔进行中(冷静时写死的规则)
@@ -26,44 +29,51 @@
 ================================================
 【大盘】
   SPX 6974 (MA50-6.5%) · RSI 39 · VIX 23.8
-  风格: MTUM/MAGS 1.01 站上20日均 → 动量MTUM
-  日性质(因子ETF超额·非纯因子): 动量+0.5 高贝+0.7 低波-0.0 价值+0.1 → 风偏进攻日
-  派发 ▆▆▆██████████▇▇▇▇█▇▇█████ (9/吸2) → 仓位20%
-  阶段P0 恐慌未释放 恐慌1/4 共识0/5 缺:QQQ站上20日线*
-  宏观 ✅ATR1470% ✗10Y4.89% ✗HYG/LQD0.7310 ✅USD/JPY162.06
+  风格: MTUM/MAGS 1.04 站上20日均 → 动量MTUM
+  日性质(因子ETF超额·非纯因子): 动量+1.6 高贝+3.1 低波-0.7 价值+1.0 → 风偏进攻日
+  派发 ▆▆▆██████████▇▇▇▇█▇▇█████ (9/吸3) → 仓位20%
+  阶段P0 恐慌未释放 恐慌2/4 共识1/5 缺:QQQ站上20日线*
+  宏观 ✅ATR1462% ✗10Y4.89% ✗HYG/LQD0.7340 ✅USD/JPY161.79
 ------------------------------------------------
 【主题雷达】今天钱去哪了(池外65主题·不给信号)
-  涨幅优先: AMEX:UUP 美元  NASDAQ:TLT 长债  AMEX:UNG 天然气  NASDAQ:HERO 游戏  AMEX:XHE 医疗设备
-  短线改善: AMEX:JETS 航空  AMEX:ARKX 太空
+  涨幅优先: AMEX:HACK 网络安全  AMEX:XHE 医疗设备  AMEX:IPO 新股  AMEX:ARKG 基因组  AMEX:XBI 生物科技
+  短线改善: AMEX:PAVE 基建  AMEX:IHI 医疗器械  AMEX:PRNT 3D打印  AMEX:FAN 风电  AMEX:IWM 小盘
 ------------------------------------------------
 【板块】
-  强: AMEX:GDX+2.0% · AMEX:XLRE+1.2%
-  主题🔥 🛡 网络安全 +4.9%  龙头 NYSE:NET
-  主题🔥 ☁ 云计算  +3.9%  龙头 NASDAQ:DDOG
-  主题🔥 矿转AIDC +2.8%  龙头 NASDAQ:WULF
-  主题🧊 🏦 降息受益 -2.2%
+  强: NASDAQ:SOXX+5.5% · AMEX:XLK+1.9%
+  主题🔥 🔥 AI算力 +4.4%  龙头 NASDAQ:AMD
+  主题🔥 ☁ 云计算  +4.2%  龙头 NASDAQ:CRWV
+  主题🔥 矿转AIDC +3.7%  龙头 NASDAQ:WULF
+  主题🔥 ⚡ AI电网 +2.9%  龙头 NYSE:GEV
+  主题🧊 💊 减肥药  -2.6%
+  主题🧊 🚀 军工   -3.4%
 ------------------------------------------------
 【个股信号】日线资格 × 日内时机（同源串联·未回测）
  ▶ 日线+日内同向
-   NASDAQ:PLTR   🟢10EMA回调   🟢突破买点
- ▶ 冲突（日线买点/日内破位）
-   NASDAQ:SPCX   💡口袋支点      🔴规避/止损
-  日内异动: NYSE:BE🔴  NASDAQ:NBIS🔥  NASDAQ:RKLB🔴  NASDAQ:LITE🔴 
-            NASDAQ:INTC🟢  NASDAQ:AMAT🟢  NASDAQ:SMH🔴  NYSE:GEV🟢 
-            NASDAQ:SNDK🔥  NASDAQ:QQQ🔴  NASDAQ:CRWD🟢  NYSE:ANET🔴 
-            NASDAQ:CRDO🟢  NASDAQ:AMD🔴  NASDAQ:MU🔴  NASDAQ:AXTI🔥 
-            AMEX:GDX🔴  NASDAQ:IREN🔴  NASDAQ:CORZ🔴  NASDAQ:RIOT🔴 
-            NASDAQ:CIFR🔥  NASDAQ:HUT🔴  NASDAQ:WULF🔥  NASDAQ:APLD🔥 
-  盘前±2%: NASDAQ:SNDK+12.8% NASDAQ:AXTI+12.0% NASDAQ:CRDO+10.9% NASDAQ:WULF+10.2% NASDAQ:AMD+10.2% NASDAQ:NBIS+9.2% NYSE:GEV+9.0% NASDAQ:MU+8.9% NASDAQ:LITE+8.5% NYSE:BE+8.3% NYSE:ANET+7.8% NASDAQ:APLD+7.1% NASDAQ:SMH+6.2% NASDAQ:RKLB-5.8% NASDAQ:AAOI+5.6% NASDAQ:AMAT+5.6% NASDAQ:CIFR+5.6% NASDAQ:INTC+5.1% NASDAQ:IREN+4.3% NASDAQ:RIOT+4.1% NASDAQ:HUT+4.1% NYSE:CAT+3.5% NASDAQ:PLTR+2.8% NASDAQ:QQQ+2.2% NASDAQ:HOOD+2.1% NASDAQ:CORZ+2.1% NASDAQ:CIBR+2.1%
+   NYSE:NET      🟢10EMA回调   🟢稳健买点
+   NASDAQ:CRDO   🚀超跌反弹      🔥强主升浪
+ ▶ 等时机（日内未给买点）
+   NASDAQ:PLTR   🟢10EMA回调   🟡警告:临近前高
+   NASDAQ:CIBR   🟢10EMA回调   🟡警告:临近前高
+ ▶ 财报窗口（信号作废）
+   NASDAQ:MU     🌊EMA金叉     ⚠️ 今日(盘后?)财报, ?
+  日内异动: NYSE:BE🟢  NASDAQ:LITE🟢  NASDAQ:AAOI🟢  NASDAQ:MSFT🟢 
+            NYSE:LLY🟢  NASDAQ:INTC🟢  NASDAQ:AMAT🟡  NASDAQ:SMH🟢 
+            NASDAQ:QQQ🟢  NYSE:CAT🟢  NASDAQ:CRWD🟢  NYSE:ANET🟢 
+            NASDAQ:HOOD🟢  NASDAQ:AMD🟢  NASDAQ:SPCX🟡  AMEX:GDX🟢 
+            NASDAQ:CORZ🔴  NASDAQ:RIOT🔴  NASDAQ:CIFR🔴  NASDAQ:HUT🔴 
+            NASDAQ:WULF🔴 
+  盘前±2%: NASDAQ:CRDO+13.7% NASDAQ:CIFR+12.1% NYSE:BE+11.4% NASDAQ:HOOD+10.1% NASDAQ:AAOI+10.0% NASDAQ:AMD+9.7% NASDAQ:LITE+9.3% NASDAQ:NBIS+9.2% NASDAQ:IREN+9.0% NASDAQ:AXTI+8.7% NASDAQ:INTC+8.2% NASDAQ:APLD+7.5% NASDAQ:SMH+7.2% NASDAQ:AMAT+6.7% NASDAQ:SNDK+5.9% NYSE:ANET+5.9% NASDAQ:HUT+5.9% NASDAQ:RIOT+5.6% NASDAQ:PLTR+5.5% NYSE:GEV+4.7% NASDAQ:MU+4.6% NASDAQ:MSFT+4.3% NYSE:CAT+4.3% NASDAQ:QQQ+4.0% NYSE:NET+3.9% NASDAQ:RKLB+3.1% NASDAQ:CORZ+2.9% NASDAQ:WULF+2.8% NASDAQ:CRWD+2.8% NASDAQ:CIBR+2.7% NYSE:SNOW+2.6% AMEX:GDX+2.3% NASDAQ:SPCX+2.3%
 ------------------------------------------------
 【走势中频】只给资格·不给买点(时机仍看日线形态×日内)
-  上升趋势占比 10% · 📣拓荆 S3⌒→S1⌐
-  🟢合格·在买点区(3): NASDAQ:CIBR NYSE:ANET NYSE:NET
+  上升趋势占比 10%
+  🟢合格·在买点区(4): NYSE:ANET NASDAQ:PLTR NASDAQ:CIBR NYSE:NET
   🟢合格·追高区勿追(0): 无
-  🔴淘汰(43): SSE:688498(源杰) NASDAQ:LITE NASDAQ:RKLB SSE:688627(精智达) SZSE:300394(天孚) SSE:688525(佰维) SZSE:300499(高澜) SSE:603986(兆易) SZSE:002837(英维克) NASDAQ:CIFR NYSE:BE SZSE:301308(江波龙) NASDAQ:HUT NASDAQ:CRWD AMEX:GDX SZSE:300502(新易盛) SSE:605589(圣泉) SZSE:300990(同飞) SSE:600183(生益) SZSE:300308(旭创) NASDAQ:SNDK SZSE:300476(胜宏) NYSE:CAT SSE:601138(富联) SSE:601208(东材) NASDAQ:SMH NASDAQ:HOOD NASDAQ:NBIS NASDAQ:AXTI SZSE:002463(沪电) NYSE:GEV SZSE:001309(德明利) NASDAQ:RIOT NYSE:LLY NASDAQ:IREN NASDAQ:INTC NASDAQ:AAOI NASDAQ:AMAT SZSE:301018(申菱) NASDAQ:CORZ NASDAQ:WULF NASDAQ:APLD NASDAQ:CRDO
+  🔴淘汰(42): NASDAQ:LITE SSE:688498(源杰) SSE:688627(精智达) SZSE:300394(天孚) SSE:688525(佰维) NASDAQ:SNDK SZSE:300499(高澜) NYSE:BE NASDAQ:RKLB NASDAQ:CIFR SSE:603986(兆易) NASDAQ:HUT SZSE:002837(英维克) NYSE:GEV NASDAQ:SMH AMEX:GDX NASDAQ:AXTI SZSE:301308(江波龙) NYSE:CAT NASDAQ:NBIS SZSE:300502(新易盛) SSE:605589(圣泉) SZSE:300990(同飞) SSE:600183(生益) SZSE:300308(旭创) SZSE:300476(胜宏) NASDAQ:INTC SSE:601138(富联) NASDAQ:HOOD SSE:601208(东材) NASDAQ:RIOT NASDAQ:IREN SZSE:002463(沪电) NASDAQ:WULF SZSE:001309(德明利) NASDAQ:AAOI NASDAQ:AMAT NASDAQ:CORZ NASDAQ:APLD SZSE:301018(申菱) NASDAQ:CRDO NYSE:LLY
 ------------------------------------------------
 【期权异动】新钱过滤(v/oi≥1.5)·T+1确认·仅佐证
-  今日: SNDKP$634M(v/oi8.8) QQQP$560M(v/oi99.0) MSFTP$404M(v/oi18.5) MU≈$307M(v/oi11.6) SMHP$138M(v/oi99.0)
+  今日: QQQC$841M(v/oi99.0) SNDKP$617M(v/oi8.8) MUC$395M(v/oi58.8) AMDC$160M(v/oi19.9) AMATP$100M(v/oi16.1)
+  T+1核对: BEC185(12-18)✗未增 BEC187.5(12-18)✗未增 BEC202.5(12-18)✗未增 BEC212.5(12-18)✗未增
 ------------------------------------------------
 
 ③ 参 考 —— 独立体系 / 背景
