@@ -1,6 +1,6 @@
 ================================================
   波哥信号 · 美股日报  数据截至 2026-12-24 收盘(ET)
-  生成 12-24 19:28 纽约 = 12-25 08:28 新加坡
+  生成 12-25 13:56 纽约 = 12-26 02:56 新加坡
 ================================================
 
 ① 决 策 —— 今天做什么
@@ -10,7 +10,7 @@
 【候选】6 只（形态+板块确认+无财报风险·未回测）
   NYSE:LLY      超跌反弹      日内:🟡警告:临近前高
   NASDAQ:HOOD   EMA金叉     日内:🟢黄金买点
-  NYSE:SNOW     10EMA回调   日内:⚪观望
+  NYSE:SNOW     10EMA回调   日内:🟢稳健买点
   NASDAQ:RIOT   10EMA回调   日内:⚪观望
   NASDAQ:HUT    10EMA回调   日内:🟢黄金买点
   NASDAQ:APLD   超跌反弹      日内:🟢强动能买点
@@ -36,11 +36,11 @@
   日性质(因子ETF超额·非纯因子): 动量-0.4 高贝-0.7 低波+0.1 价值-0.3 → 去杠杆/轮动日
   派发 ███████▇▇▇▇█▇▇██████▄▄▃▂▁ (0/吸4) → 仓位20%
   阶段P0 恐慌未释放 恐慌1/4 共识2/5 缺:双指数五日收益率均为正
-  宏观 ✅ATR1462% ✗10Y5.03% ✅HYG/LQD0.7412 ✅USD/JPY161.93
+  宏观 ✅ATR1462% ✗10Y5.03% ✅HYG/LQD0.7412 ✅USD/JPY161.81
 ------------------------------------------------
 【主题雷达】今天钱去哪了(池外65主题·不给信号)
   涨幅优先: AMEX:HACK 网络安全  AMEX:XLC 通讯服务 (Communication)  AMEX:ITA 国防军工 (Defense)  NASDAQ:SKYY 云计算  NASDAQ:HERO 游戏
-  短线改善: AMEX:XME 金属矿业  AMEX:NLR 核能  AMEX:REMX 稀土  AMEX:IHI 医疗器械  AMEX:IEO 油气上游
+  短线改善: AMEX:XME 金属矿业  AMEX:PRNT 3D打印  AMEX:NLR 核能  AMEX:REMX 稀土  AMEX:IHI 医疗器械
 ------------------------------------------------
 【板块】
   强: 无
@@ -48,13 +48,13 @@
 【个股信号】日线资格 × 日内时机（同源串联·未回测）
  ▶ 日线+日内同向
    NASDAQ:HOOD   🌊EMA金叉     🟢黄金买点
+   NYSE:SNOW     🟢10EMA回调   🟢稳健买点
    NASDAQ:HUT    🟢10EMA回调   🟢黄金买点
    NASDAQ:APLD   🚀超跌反弹      🟢强动能买点
  ▶ 等时机（日内未给买点）
    NASDAQ:AAOI   🚀超跌反弹      ⚪观望
    NYSE:LLY      🚀超跌反弹      🟡警告:临近前高
    NYSE:CAT      🌊EMA金叉     ⚪观望
-   NYSE:SNOW     🟢10EMA回调   ⚪观望
    NASDAQ:RIOT   🟢10EMA回调   ⚪观望
  ▶ 冲突（日线买点/日内破位）
    NASDAQ:LITE   🟢10EMA回调   🔴规避/止损
@@ -64,13 +64,14 @@
             NASDAQ:CIBR🟢  NASDAQ:IREN🔴  NASDAQ:WULF🟢 
 ------------------------------------------------
 【走势中频】只给资格·不给买点(时机仍看日线形态×日内)
-  上升趋势占比 14% · 📣MSFT S1⌐→S2↑
+  上升趋势占比 14%
   🟢合格·在买点区(6): NYSE:NET NYSE:ANET NASDAQ:PLTR NASDAQ:CIBR NYSE:SNOW NASDAQ:CRWD
   🟢合格·追高区勿追(0): 无
   🔴淘汰(43): NASDAQ:QQQ NASDAQ:HOOD NYSE:CAT NYSE:GEV NASDAQ:LITE NYSE:BE NASDAQ:SMH NASDAQ:INTC NASDAQ:CIFR NASDAQ:CORZ NASDAQ:IREN NASDAQ:WULF NASDAQ:CRDO NASDAQ:RKLB NASDAQ:SNDK NASDAQ:AXTI NASDAQ:NBIS NASDAQ:HUT AMEX:GDX NASDAQ:RIOT SZSE:300990(同飞) SZSE:300499(高澜) NASDAQ:APLD SSE:688627(精智达) SZSE:002837(英维克) NASDAQ:AMAT NYSE:LLY SZSE:301308(江波龙) SSE:601138(富联) SSE:688498(源杰) SSE:605589(圣泉) SZSE:300394(天孚) SSE:688525(佰维) NASDAQ:AAOI SSE:600183(生益) SSE:603986(兆易) SZSE:300308(旭创) SZSE:300502(新易盛) SSE:601208(东材) SZSE:300476(胜宏) SZSE:001309(德明利) SZSE:301018(申菱) SZSE:002463(沪电)
 ------------------------------------------------
 【期权异动】新钱过滤(v/oi≥1.5)·T+1确认·仅佐证
   今日: QQQ≈$58M(v/oi99.0) MU≈$51M(v/oi58.9) PLTRC$17M(v/oi24.0) SNDK≈$13M(v/oi17.0) HOODC$11M(v/oi11.7)
+  T+1核对: BEC180(12-31)✗未增 BEC215(12-31)✗未增 BEC225(12-31)✗未增 BEC235(12-31)✗未增
 ------------------------------------------------
 
 ③ 参 考 —— 独立体系 / 背景
