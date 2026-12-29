@@ -1,6 +1,6 @@
 ================================================
   波哥信号 · 美股日报  数据截至 2026-12-28 收盘(ET)
-  生成 12-28 22:06 纽约 = 12-29 11:06 新加坡
+  生成 12-29 15:18 纽约 = 12-30 04:18 新加坡
 ================================================
 
 ① 决 策 —— 今天做什么
@@ -8,17 +8,17 @@
 【结论】仓位上限 40% · 阶段P0 · 宏观3/4 · 抱团MAGS
 ------------------------------------------------
 【候选】11 只（形态+板块确认+无财报风险·未回测）
-  NYSE:BE       10EMA回调   日内:🟡跳空低开,买点降级
-  NASDAQ:LITE   10EMA回调   日内:🟡跳空低开,买点降级
-  NASDAQ:AAOI   超跌反弹      日内:🟡跳空低开,买点降级
-  NASDAQ:QQQ    10EMA回调   日内:🟡警告:临近前高
-  NASDAQ:CRWD   10EMA回调   日内:🟢突破买点
-  NASDAQ:HOOD   10EMA回调   日内:⚪观望
-  NASDAQ:AMD    10EMA回调   日内:🟢突破买点
-  NYSE:SNOW     10EMA回调   日内:🟢突破买点
-  NASDAQ:RIOT   10EMA回调   日内:🟡跳空低开,买点降级
-  NASDAQ:CIFR   10EMA回调   日内:🟡跳空低开,买点降级
-  NASDAQ:APLD   超跌反弹      日内:🟡跳空低开,买点降级
+  NYSE:BE       10EMA回调   日内:🔴规避/止损
+  NASDAQ:LITE   10EMA回调   日内:⚪观望
+  NASDAQ:AAOI   超跌反弹      日内:🔴规避/止损
+  NASDAQ:QQQ    10EMA回调   日内:🔴规避/止损
+  NASDAQ:CRWD   10EMA回调   日内:⚪观望
+  NASDAQ:HOOD   10EMA回调   日内:🔴规避/止损
+  NASDAQ:AMD    10EMA回调   日内:⚪观望
+  NYSE:SNOW     10EMA回调   日内:🟢稳健买点
+  NASDAQ:RIOT   10EMA回调   日内:🔴规避/止损
+  NASDAQ:CIFR   10EMA回调   日内:🔴规避/止损
+  NASDAQ:APLD   超跌反弹      日内:🔴规避/止损
 【否决】
   NASDAQ:SPCX   板块背离
 【风险】无近端风险事件
@@ -38,11 +38,11 @@
   日性质(因子ETF超额·非纯因子): 动量+0.3 高贝-0.2 低波+0.3 价值-0.3 → 中性日
   派发 ██████▇▇▇▇█▇▇██████▄▄▃▂▁▁ (0/吸4) → 仓位40%
   阶段P0 恐慌未释放 恐慌1/4 共识2/5 缺:双指数五日收益率均为正
-  宏观 ✅ATR1457% ✗10Y5.04% ✅HYG/LQD0.7413 ✅USD/JPY162.69
+  宏观 ✅ATR1457% ✗10Y5.04% ✅HYG/LQD0.7413 ✅USD/JPY161.91
 ------------------------------------------------
 【主题雷达】今天钱去哪了(池外65主题·不给信号)
-  涨幅优先: AMEX:HACK 网络安全  AMEX:XLC 通讯服务 (Communication)  AMEX:ITA 国防军工 (Defense)  NASDAQ:SKYY 云计算  AMEX:XLRE 房地产 (Real Estate)
-  短线改善: AMEX:FAN 风电  AMEX:USMV 低波  NASDAQ:ESPO 电竞  AMEX:XLU 公用事业/AI电网 (Utilities)  AMEX:IEO 油气上游
+  涨幅优先: AMEX:HACK 网络安全  AMEX:ITA 国防军工 (Defense)  AMEX:XLC 通讯服务 (Communication)  AMEX:XLRE 房地产 (Real Estate)  NASDAQ:SKYY 云计算
+  短线改善: AMEX:REMX 稀土  AMEX:XME 金属矿业  AMEX:XLB 基础材料 (Materials)  AMEX:XLV 医疗健康 (Health Care)  AMEX:XLF 金融板块 (Financials)
 ------------------------------------------------
 【板块】
   强: 无
@@ -50,32 +50,36 @@
 ------------------------------------------------
 【个股信号】日线资格 × 日内时机（同源串联·未回测）
  ▶ 日线+日内同向
-   NASDAQ:CRWD   🟢10EMA回调   🟢突破买点
-   NASDAQ:AMD    🟢10EMA回调   🟢突破买点
-   NYSE:SNOW     🟢10EMA回调   🟢突破买点
+   NYSE:SNOW     🟢10EMA回调   🟢稳健买点
  ▶ 等时机（日内未给买点）
-   NYSE:BE       🟢10EMA回调   🟡跳空低开,买点降级
-   NASDAQ:LITE   🟢10EMA回调   🟡跳空低开,买点降级
-   NASDAQ:AAOI   🚀超跌反弹      🟡跳空低开,买点降级
-   NASDAQ:QQQ    🟢10EMA回调   🟡警告:临近前高
-   NASDAQ:HOOD   🟢10EMA回调   ⚪观望
+   NASDAQ:LITE   🟢10EMA回调   ⚪观望
+   NASDAQ:CRWD   🟢10EMA回调   ⚪观望
+   NASDAQ:AMD    🟢10EMA回调   ⚪观望
    NASDAQ:SPCX   🟢10EMA回调   ⚪观望
-   NASDAQ:RIOT   🟢10EMA回调   🟡跳空低开,买点降级
-   NASDAQ:CIFR   🟢10EMA回调   🟡跳空低开,买点降级
-   NASDAQ:APLD   🚀超跌反弹      🟡跳空低开,买点降级
-  日内异动: NASDAQ:NBIS🟡  NASDAQ:INTC🟢  NASDAQ:AMAT🟢  NASDAQ:SMH🟢 
-            NYSE:GEV🟢  NASDAQ:SNDK🟡  NYSE:CAT🟡  NYSE:ANET🟢 
-            NASDAQ:CRDO🟡  NASDAQ:MU🟡  NASDAQ:PLTR🟢  AMEX:GDX🟡 
-            NASDAQ:IREN🟡  NASDAQ:CORZ🟡  NASDAQ:HUT🟡  NASDAQ:WULF🟡 
+ ▶ 冲突（日线买点/日内破位）
+   NYSE:BE       🟢10EMA回调   🔴规避/止损
+   NASDAQ:AAOI   🚀超跌反弹      🔴规避/止损
+   NASDAQ:QQQ    🟢10EMA回调   🔴规避/止损
+   NASDAQ:HOOD   🟢10EMA回调   🔴规避/止损
+   NASDAQ:RIOT   🟢10EMA回调   🔴规避/止损
+   NASDAQ:CIFR   🟢10EMA回调   🔴规避/止损
+   NASDAQ:APLD   🚀超跌反弹      🔴规避/止损
+  日内异动: NASDAQ:NBIS🔴  NASDAQ:RKLB🔴  NASDAQ:MSFT🟢  NYSE:LLY🟡 
+            NASDAQ:AMAT🔴  NASDAQ:SMH🔴  NYSE:GEV🔴  NASDAQ:SNDK🟢 
+            NYSE:CAT🟢  NASDAQ:CRDO🔴  NASDAQ:MU🔴  NASDAQ:AXTI🔴 
+            NASDAQ:CIBR🟢  AMEX:GDX🔴  NASDAQ:IREN🔴  NASDAQ:CORZ🔴 
+            NASDAQ:HUT🔴  NASDAQ:WULF🔴 
+  盘前±2%: NASDAQ:CIFR-6.0% NASDAQ:MU-4.7% NASDAQ:CRDO-4.0% NASDAQ:CORZ-3.6% NASDAQ:AXTI-3.5% NASDAQ:NBIS-3.4% NASDAQ:AAOI-3.2% NASDAQ:HUT-2.6% NASDAQ:AMAT-2.3% NASDAQ:RIOT-2.1% NASDAQ:HOOD-2.1% NYSE:BE-2.0%
 ------------------------------------------------
 【走势中频】只给资格·不给买点(时机仍看日线形态×日内)
   上升趋势占比 10%
   🟢合格·在买点区(5): NYSE:NET NYSE:ANET NASDAQ:PLTR NASDAQ:CIBR NASDAQ:CRWD
   🟢合格·追高区勿追(0): 无
-  🔴淘汰(44): NASDAQ:QQQ NYSE:SNOW NASDAQ:IREN NASDAQ:RIOT NASDAQ:HOOD NASDAQ:CORZ NYSE:CAT NYSE:GEV NASDAQ:WULF NASDAQ:APLD NYSE:BE NASDAQ:LITE NASDAQ:SMH NASDAQ:CIFR NASDAQ:INTC NASDAQ:HUT NASDAQ:NBIS NASDAQ:CRDO NASDAQ:SNDK NASDAQ:AMAT NASDAQ:AXTI AMEX:GDX SZSE:300499(高澜) SZSE:300394(天孚) SSE:688627(精智达) NASDAQ:RKLB SZSE:300990(同飞) NYSE:LLY SZSE:002837(英维克) SSE:688498(源杰) SZSE:301308(江波龙) SSE:600183(生益) NASDAQ:AAOI SZSE:300308(旭创) SSE:605589(圣泉) SSE:688525(佰维) SZSE:300502(新易盛) SSE:601138(富联) SSE:603986(兆易) SSE:601208(东材) SZSE:001309(德明利) SZSE:300476(胜宏) SZSE:002463(沪电) SZSE:301018(申菱)
+  🔴淘汰(44): NASDAQ:QQQ NYSE:SNOW NASDAQ:IREN NASDAQ:RIOT NASDAQ:HOOD NASDAQ:CORZ NYSE:CAT NYSE:GEV NASDAQ:WULF NASDAQ:APLD NYSE:BE NASDAQ:LITE NASDAQ:SMH NASDAQ:CIFR NASDAQ:INTC NASDAQ:HUT NASDAQ:NBIS NASDAQ:CRDO NASDAQ:SNDK NASDAQ:AMAT NASDAQ:AXTI AMEX:GDX SZSE:300499(高澜) NASDAQ:RKLB NYSE:LLY SZSE:300990(同飞) SSE:688627(精智达) SZSE:002837(英维克) SZSE:301308(江波龙) SZSE:300394(天孚) NASDAQ:AAOI SSE:600183(生益) SSE:605589(圣泉) SSE:688498(源杰) SSE:688525(佰维) SZSE:300308(旭创) SSE:603986(兆易) SZSE:300502(新易盛) SSE:601208(东材) SSE:601138(富联) SZSE:001309(德明利) SZSE:300476(胜宏) SZSE:002463(沪电) SZSE:301018(申菱)
 ------------------------------------------------
 【期权异动】新钱过滤(v/oi≥1.5)·T+1确认·仅佐证
-  今日: QQQC$126M(v/oi96.8) MU≈$105M(v/oi99.0) AMDC$38M(v/oi27.9) SNDK≈$27M(v/oi14.7) INTCC$18M(v/oi9.7)
+  今日: QQQP$472M(v/oi99.0) MUP$274M(v/oi99.0) AMDC$69M(v/oi47.2) SPCX≈$66M(v/oi99.0) SNDK≈$20M(v/oi8.4)
+  T+1核对: BEC207.5(12-31)✗未增 BEC210(12-31)✗未增 BEC212.5(12-31)✗未增 BEC215(12-31)✗未增
 ------------------------------------------------
 
 ③ 参 考 —— 独立体系 / 背景
