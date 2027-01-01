@@ -1,11 +1,11 @@
 ================================================
   波哥信号 · 美股日报  数据截至 2026-12-30 收盘(ET)
-  生成 12-31 15:05 纽约 = 01-01 04:05 新加坡
+  生成 12-31 20:30 纽约 = 01-01 09:30 新加坡
 ================================================
 
 ① 决 策 —— 今天做什么
 ================================================
-【结论】仓位上限 80% · 阶段P0 · 宏观3/4 · 动量MTUM
+【结论】仓位上限 60% · 阶段P0 · 宏观3/4 · 动量MTUM
 ------------------------------------------------
 【候选】6 只（形态+板块确认+无财报风险·未回测）
   NASDAQ:QQQ    10EMA回调   日内:🔴规避/止损
@@ -22,9 +22,9 @@
 【财报7日】✓已核 ?待核 —— 窗口内信号一律作废
   01-07 周四  NASDAQ:APLD?
 【恐慌买入计划】🔔进行中(冷静时写死的规则)
-  ①恐慌档 ✅已触发11-05 — 派发2(峰9) 距60日高-6.2% · 门槛 派发≥6 且 回撤≤-5.0%
+  ①恐慌档 ✅已触发11-05 — 派发3(峰7) 距60日高-7.0% · 门槛 派发≥6 且 回撤≤-5.0%
   ②释放档 ✅已触发11-09 — 阶段P0
-  ③确认档 ✅已触发12-17 — 阶段P0 · 派发2 · 未站上MA50
+  ③确认档 ✅已触发12-17 — 阶段P0 · 派发3 · 未站上MA50
   买什么: 指数(QQQ/SPY)不是个股——指数不归零/不需基本面判断/不被单票爆雷打脸, "机会几乎不会错"只在指数上成立
   纪律: 每档只动预留现金1/3 · 框架底无止损位 · 单档触发一次不重复
 ------------------------------------------------
@@ -32,16 +32,16 @@
 ② 证 据 —— 凭什么这么判
 ================================================
 【大盘】
-  SPX 7331 (MA50-0.7%) · RSI 53 · VIX 16.8
+  SPX 7266 (MA50-1.5%) · RSI 61 · VIX 17.7
   风格: MTUM/MAGS 1.02 站上20日均 → 动量MTUM
   日性质(因子ETF超额·非纯因子): 动量+0.6 高贝+0.1 低波+0.3 价值-0.2 → 中性日
-  派发 ████▇▇▇▇█▇▇██████▄▄▃▂▁▁▂▃ (2/吸4) → 仓位80%
+  派发 ███▇▇▇▇█▇▇██████▄▄▃▂▁▁▂▃▄ (3/吸4) → 仓位60%
   阶段P0 恐慌未释放 恐慌1/4 共识1/5 缺:SMH站上20日线
-  宏观 ✅ATR1453% ✗10Y5.06% ✅HYG/LQD0.7410 ✅USD/JPY162.74
+  宏观 ✅ATR1453% ✗10Y5.20% ✅HYG/LQD0.7410 ✅USD/JPY162.43
 ------------------------------------------------
 【主题雷达】今天钱去哪了(池外65主题·不给信号)
-  涨幅优先: AMEX:HACK 网络安全  NASDAQ:WCLD 云软件  NASDAQ:HERO 游戏  AMEX:ITA 国防军工 (Defense)  AMEX:XLE 能源板块 (Energy)
-  短线改善: AMEX:XLV 医疗健康 (Health Care)  AMEX:XLP 必选消费 (Staples)  AMEX:XLF 金融板块 (Financials)  AMEX:IEO 油气上游  AMEX:CRAK 炼化下游
+  涨幅优先: AMEX:HACK 网络安全  NASDAQ:WCLD 云软件  NASDAQ:SKYY 云计算  AMEX:IGV 软件  AMEX:ITA 国防军工 (Defense)
+  短线改善: AMEX:IHI 医疗器械  AMEX:XLV 医疗健康 (Health Care)  AMEX:JETS 航空  AMEX:IEO 油气上游  AMEX:PRNT 3D打印
 ------------------------------------------------
 【板块】
   强: 无
@@ -50,12 +50,12 @@
 ------------------------------------------------
 【个股信号】日线资格 × 日内时机（同源串联·未回测）
  ▶ 日线+日内同向
+   NYSE:BE       🟢10EMA回调   🟢稳健买点
    NYSE:GEV      🟢10EMA回调   🟢稳健买点
+   NASDAQ:AMD    🟢10EMA回调   🟢黄金买点
  ▶ 等时机（日内未给买点）
-   NASDAQ:AMD    🟢10EMA回调   ⚪观望
    NASDAQ:SPCX   🟢10EMA回调   ⚪观望
  ▶ 冲突（日线买点/日内破位）
-   NYSE:BE       🟢10EMA回调   🔴规避/止损
    NASDAQ:QQQ    🟢10EMA回调   🔴规避/止损
    NYSE:CAT      🟢10EMA回调   🔴规避/止损
    NASDAQ:CRWD   💡口袋支点      🔴规避/止损
@@ -65,19 +65,18 @@
             NYSE:LLY🔴  NASDAQ:INTC🔴  NASDAQ:AMAT🔴  NASDAQ:SMH🔴 
             NASDAQ:SNDK🔴  NYSE:NET🔴  NYSE:ANET🔴  NASDAQ:CRDO🟢 
             NASDAQ:HOOD🔴  NASDAQ:MU🔴  NASDAQ:AXTI🔴  NYSE:SNOW🟢 
-            AMEX:GDX🔴  NASDAQ:IREN🔴  NASDAQ:CORZ🟢  NASDAQ:RIOT🟢 
-            NASDAQ:CIFR🟢  NASDAQ:HUT🔴  NASDAQ:WULF🔴  NASDAQ:APLD🔴 
-  盘前±2%: NASDAQ:AXTI-5.3% NASDAQ:IREN-3.8% NASDAQ:RKLB-3.8% NASDAQ:HUT-3.6% NASDAQ:CIFR-3.4% NASDAQ:APLD-3.3% NASDAQ:AAOI-3.2% NYSE:BE-3.1% NASDAQ:NBIS-2.9% NASDAQ:WULF-2.9% NASDAQ:MU-2.6% NASDAQ:INTC-2.5% NYSE:ANET-2.2% NASDAQ:SNDK-2.1% NASDAQ:LITE-2.1%
+            AMEX:GDX🔴  NASDAQ:CORZ🟢  NASDAQ:RIOT🟢  NASDAQ:HUT🔴 
+            NASDAQ:WULF🔴  NASDAQ:APLD🟢 
+  盘前±2%: NASDAQ:AXTI-5.3% NASDAQ:IREN-3.8% NASDAQ:CIFR-3.7% NASDAQ:AAOI-3.5% NASDAQ:HUT-3.4% NASDAQ:NBIS-3.4% NASDAQ:RKLB-3.4% NASDAQ:MU-3.2% NASDAQ:CORZ-3.0% NASDAQ:WULF-3.0% NYSE:BE-2.9% NASDAQ:LITE-2.8% NYSE:ANET-2.5% NASDAQ:INTC-2.4% NASDAQ:SNDK-2.2% NASDAQ:APLD-2.1%
 ------------------------------------------------
 【走势中频】只给资格·不给买点(时机仍看日线形态×日内)
-  上升趋势占比 10%
+  上升趋势占比 10% · 📣南亚 S1⌐→S4↓
   🟢合格·在买点区(5): NYSE:NET NASDAQ:CRWD NYSE:ANET NASDAQ:PLTR NASDAQ:CIBR
   🟢合格·追高区勿追(0): 无
-  🔴淘汰(44): NYSE:SNOW NASDAQ:QQQ NYSE:GEV NYSE:CAT NYSE:BE NASDAQ:LITE NASDAQ:INTC NASDAQ:IREN NASDAQ:HOOD NASDAQ:SMH NASDAQ:WULF NASDAQ:RIOT NASDAQ:CORZ NASDAQ:APLD NASDAQ:SNDK NYSE:LLY NASDAQ:CRDO NASDAQ:NBIS NASDAQ:CIFR NASDAQ:AXTI SZSE:300499(高澜) NASDAQ:AMAT SSE:688627(精智达) SZSE:300990(同飞) NASDAQ:RKLB NASDAQ:HUT SZSE:002837(英维克) AMEX:GDX SZSE:300394(天孚) SZSE:301308(江波龙) SSE:688498(源杰) SSE:600183(生益) SSE:605589(圣泉) NASDAQ:AAOI SZSE:300308(旭创) SSE:603986(兆易) SSE:688525(佰维) SSE:601138(富联) SZSE:300502(新易盛) SSE:601208(东材) SZSE:001309(德明利) SZSE:300476(胜宏) SZSE:002463(沪电) SZSE:301018(申菱)
+  🔴淘汰(45): NYSE:SNOW NASDAQ:QQQ NYSE:GEV NYSE:CAT NYSE:BE NASDAQ:LITE NASDAQ:INTC NASDAQ:IREN NASDAQ:HOOD NASDAQ:SMH NASDAQ:WULF NASDAQ:RIOT NASDAQ:CORZ NASDAQ:APLD NASDAQ:SNDK SSE:688519(南亚) NYSE:LLY NASDAQ:CRDO NASDAQ:NBIS SZSE:300499(高澜) SZSE:002837(英维克) NASDAQ:CIFR NASDAQ:AXTI SZSE:300990(同飞) NASDAQ:AMAT SSE:688627(精智达) NASDAQ:RKLB NASDAQ:HUT AMEX:GDX SZSE:301308(江波龙) SSE:688498(源杰) SSE:600183(生益) SZSE:300394(天孚) SSE:605589(圣泉) NASDAQ:AAOI SSE:601138(富联) SSE:688525(佰维) SZSE:300308(旭创) SSE:603986(兆易) SSE:601208(东材) SZSE:300502(新易盛) SZSE:001309(德明利) SZSE:002463(沪电) SZSE:300476(胜宏) SZSE:301018(申菱)
 ------------------------------------------------
 【期权异动】新钱过滤(v/oi≥1.5)·T+1确认·仅佐证
-  今日: QQQP$498M(v/oi99.0) MUP$246M(v/oi99.0) PLTR≈$26M(v/oi99.0) AMD≈$25M(v/oi99.0) SPCXC$24M(v/oi12.0)
-  T+1核对: BEC207.5(12-31)✗未增 BEC210(12-31)✅开仓 BEC212.5(12-31)✗未增 BEC215(12-31)✗未增
+  今日: SNDKP$603M(v/oi12.7) INTCP$520M(v/oi28.1) AMATP$161M(v/oi7.9) NBISP$115M(v/oi10.5) QQQ≈$101M(v/oi99.0)
 ------------------------------------------------
 
 ③ 参 考 —— 独立体系 / 背景
